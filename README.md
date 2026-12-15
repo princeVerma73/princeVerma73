@@ -6,7 +6,7 @@
 <!-- ===================== TYPING ANIMATION ===================== -->
 <p align="center">
   <a href="https://github.com/princeVerma73">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=900&lines=Building+Multi-Agent+RAG+Systems+with+Guardrails;LangGraph+%7C+LangChain+%7C+Qdrant+%7C+FastAPI;Amazon+ML+Challenge+%E2%80%94+Top+2%2C500+of+89%2C000%2B;Adobe+Hackathon+%E2%80%94+Top+0.41%25;Flipkart+GRiD+8.0+Semi-Finalist;Solved+470%2B+DSA+Problems;Turning+Ideas+Into+Practical+AI+Solutions" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=900&lines=Building+Agentic+AI+Systems+with+Guardrails;LangGraph+%7C+LangChain+%7C+Qdrant+%7C+FastAPI;Amazon+ML+Challenge+%E2%80%94+Top+2%2C500+of+89%2C000%2B;Adobe+Hackathon+%E2%80%94+Top+0.41%25;Flipkart+GRiD+8.0+Semi-Finalist;Solved+500%2B+DSA+Problems;Turning+Ideas+Into+Practical+AI+Solutions" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -27,66 +27,66 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech CSE @ IIIT Bhagalpur (2024 – 2028)
-- 🤖 Applied AI/ML engineer building multi-agent RAG systems with guardrails
+- 🤖 Applied AI/ML engineer building LangGraph-based RAG and agentic systems with guardrails
 - 🧠 Deep learning models served through FastAPI
-- 💼 Former Generative AI Intern @ DStarix Techno (Jul – Sep 2026)
+- 💼 Former AI Intern @ DStarix Techno (Jul – Sep 2026)
 - 🌐 Open to remote opportunities & internships
-- 📫 Reach me: [princeverma87496@gmail.com](mailto:princeverma87496@gmail.com)
+- 📫 Reach me: [kprince8227@gmail.com](mailto:kprince8227@gmail.com)
+
 ---
 
 ## 🏅 Highlights
 
 - 🥇 **Adobe University Hackathon 2026** — Top 0.41% nationwide out of 3.1L+ registrations
-- 🛒 **Amazon ML Challenge** — Ranked top 2,500 of 89,000+ participants
+- 🛒 **Amazon ML Challenge 2026** — Ranked top 2,500 of 89,000+ participants
 - 🏆 **Flipkart GRiD 8.0** — Semi-Finalist among 1.65L+ participants
-- 💻 **470+ DSA problems** solved across LeetCode, GeeksforGeeks and CodeChef
+- 💻 **500+ DSA problems** solved across LeetCode, GeeksforGeeks and CodeChef
+
 ---
 
 ## 💼 Experience
 
-### 🧪 Generative AI Intern — DStarix Techno
+### 🧪 AI Intern — DStarix Techno
 **Remote** | Jul 2026 – Sep 2026
 
-Contributed to **ResolveX**, a production AI customer support platform.
-
-- 🤖 Engineered a **LangGraph multi-agent workflow** (intent router + 5 specialist agents) for automated triage, tool-based order lookups and human escalation via REST/WebSockets
-- 📚 Architected a **hybrid RAG pipeline** over 7 policy documents using **Qdrant, Gemini embeddings and FlashRank reranking**, with a ≥ 0.75 confidence threshold to cut hallucinations and auto-escalate low-confidence queries to support tickets
-- 🛡️ Built backend services with **FastAPI, Supabase PostgreSQL (7 tables)** and **9 production guardrails**, plus a **Redis cache (1-hour TTL)** to reduce repeated LLM calls
-- 🚀 Deployed via **GitHub Actions CI/CD** to Render (backend) and Netlify (frontend), backed by a **230+ test pytest suite**
+- 🤖 Built **ResolveX**, an AI customer-support backend with a **LangGraph workflow** (5-way intent router, specialist nodes, deterministic human escalation), server-side **IDOR ownership checks**, and **FastAPI REST and WebSocket** endpoints
+- 📚 Engineered **hybrid RAG** over 7 policy documents (**pgvector HNSW + Postgres GIN full-text, weighted RRF 0.7/0.3, FlashRank rerank**, adaptive query rewrite below 0.62). On a 40-question hand-written golden set: lexical **Recall@3 0% → 60%**, false escalations **86.7% → 0%**, and **30/30** answers with valid inline citations
+- 🧪 Used evals to find and fix a bug that let in-transit orders be cancelled (order tool eval **6/7 → 7/7**), with regression tests added — **262 passing pytest tests**
+- ⚡ Added **Redis cache-aside** (median latency ~5–6 s → ~2 ms on repeated queries, 0 tokens on hits), multi-provider LLM failover, a 3-state circuit breaker and prompt-injection guardrails. Deployed with **Docker Compose** on Render and Netlify
 
 ---
 
 ## 🧠 Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,sklearn,fastapi,streamlit,postgres,redis,sqlite,docker,git,github,vercel,netlify,linux,vscode&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,sklearn,fastapi,streamlit,postgres,redis,sqlite,docker,git,github,aws,vercel,netlify,linux,vscode&perline=9" />
 </p>
 
 | Category | Skills |
 |---|---|
 | **Languages** | `Python` · `C++` · `C` · `SQL` |
-| **GenAI & LLM Engineering** | `LangGraph` · `LangChain` · `RAG` · `Hybrid Search` · `FlashRank` · `Guardrails` · `Tool Calling` · `Gemini API` |
-| **ML & Data** | `NumPy` · `Pandas` · `Scikit-learn` · `CatBoost` · `RapidFuzz` · `TF-IDF` |
-| **Deep Learning** | `PyTorch` · `Computer Vision` |
-| **Vector Search & DBs** | `Qdrant` · `Embeddings` · `PostgreSQL (Supabase)` · `Redis` · `SQLite` |
-| **Backend & Tools** | `FastAPI` · `WebSockets` · `Pydantic` · `pytest` · `Git/GitHub` · `Render` · `Netlify` · `Vercel` · `Streamlit` |
+| **GenAI & LLM Engineering** | `LangGraph` · `RAG` · `Hybrid Search (RRF)` · `Reranking (FlashRank)` · `Guardrails` |
+| **ML & Data** | `Scikit-learn` · `XGBoost` · `LightGBM` · `CatBoost` · `NumPy` · `Pandas` |
+| **Deep Learning** | `PyTorch` · `Computer Vision` · `CNNs` · `ResNet` · `Siamese Networks` |
+| **Vector Search & DBs** | `pgvector` · `Qdrant` · `Embeddings` · `PostgreSQL (Supabase)` · `Redis` |
+| **Backend & Tools** | `FastAPI` · `WebSockets` · `Pydantic` · `Docker` · `Docker Compose` · `pytest` · `Git/GitHub` · `AWS EC2` · `Render` · `Netlify` · `Vercel` · `Streamlit` |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏢 Business Entity Resolution Pipeline — *Amazon ML Challenge (Sep 2026)*
-`Python` · `CatBoost` · `RapidFuzz` · `scikit-learn` · `TF-IDF`
+### 💸 DisputeAgent — *Autonomous Payout Dispute Engine (Dec 2026)*
+`Python` · `FastAPI` · `LangGraph` · `PostgreSQL` · `Redis` · `Docker` · `AWS EC2`
 
-- Matched **1.73M reference businesses** against **~10M noisy records** across US, India and unseen-country (France) data — **ranked top 2,500 of 89,000+** (score **0.863**)
-- Cut search space from **1.7 × 10¹³ pairs to ~3.5 × 10⁷ (>99.999%)** using country-partitioned, two-stage sparse TF-IDF blocking with **96.5% candidate recall**
-- Engineered **18 pairwise features** and trained a precision-tuned **CatBoost** classifier; a dual-threshold F0.5 optimizer lifted precision from **0.897 → 0.952**
-- Streamed inference in 20k-query chunks (peak RAM < 2 GB), passed the official validator with zero errors
+- 🧮 **Hybrid agentic & finance engine:** multi-turn **LangGraph ReAct agent** with a deterministic **ROUND_HALF_UP** Python payout calculator (40 riders, 3,304 trips, 3,222 ledger lines) to reconcile missing fares, surge multipliers, 12-order daily incentives and duplicate penalties
+- 🛡️ **Financial & identity guardrails:** server-side **IDOR rider isolation**, disbursement amounts stripped from LLM tool schemas, and hard auto-settlement limits (≤ Rs. 200 ceiling, 1 auto-payout/rider/IST day) routing high-value claims to human Ops review
+- 🔁 **Concurrency, idempotency & failover:** pre-LLM message-id deduplication, PostgreSQL transaction locks, idempotency reservations, Ops-queue guards and multi-provider 429 failover — validated across **111/111 pytest tests** and **24/24 live eval scenarios**
+- ⚡ **Streaming, caching & deployment:** SSE token streaming, a two-tier read cache (Redis + 512-key in-memory TTLCache with write-through invalidation), and a dual-role Rider/Ops UI containerized with **Docker Compose on AWS EC2**
 
 ### 🤖 ResolveX — *AI Customer Support Platform (DStarix)*
-`LangGraph` · `Qdrant` · `Gemini` · `FlashRank` · `FastAPI` · `Redis` · `Supabase` · `GitHub Actions`
+`LangGraph` · `pgvector` · `FlashRank` · `FastAPI` · `Redis` · `Supabase` · `Docker`
 
-Multi-agent support system with intent routing, 5 specialist agents, hybrid RAG, confidence-based escalation, and 9 production guardrails.
+Production-style support backend with a 5-way intent router, specialist agents, hybrid RAG with reranking, deterministic human escalation and prompt-injection guardrails — backed by **262 passing tests**.
 
 ### 👨‍👩‍👧 Kinship Verification — *Siamese Network (Jul 2026)*
 `PyTorch` · `ResNet18` · `FastAPI` · `Computer Vision` · `Render`
@@ -102,16 +102,17 @@ Multi-agent support system with intent routing, 5 specialist agents, hybrid RAG,
 
 | Platform | Achievement |
 |----------|-------------|
-| 🟠 **LeetCode** | **248 solved** (Easy 125 · Medium 118 · Hard 5) · Rating **1531** · Top 36.78% · 100 Days Badge 2026 |
-| 🟣 **Codolio** | **474 questions solved** · **354 DSA** (Easy 189 · Medium 158 · Hard 7) |
-| 📅 **Active Days** | **207** (Codolio) |
-| 🔥 **Max Streak** | **50 days** (LeetCode) |
-| 🏁 **Contests** | **38 attended** |
-| ⭐ **CodeChef** | **1391** (max 1391) |
-| ⭐ **CodeChef DSA** | **1497** (max 1497) |
-| 🌍 **Codolio Global Rank** | **12284** |
+| 🟣 **Codolio** | **525 questions solved** · **393 DSA** (Easy 209 · Medium 177 · Hard 7) · 113 Competitive Programming |
+| 📅 **Active Days** | **244** (Codolio) · **414** submissions |
+| 🔥 **Max Streak** | **50 days** |
+| 🏁 **Contests** | **43 attended** (LeetCode 13 · CodeChef 25 · Codeforces 1 · CodeChef DSA 4) |
+| 🟠 **LeetCode** | Rating **1507** (max **1531**) |
+| ⭐ **CodeChef** | **1429** (max 1429) |
+| ⭐ **CodeChef DSA** | **1564** (max 1564) |
+| 🔵 **Codeforces** | Newbie · **381** (max 381) |
 
 🔗 [LeetCode](https://leetcode.com/u/prince765/) · [Codolio](https://codolio.com/profile/prince_verma73)
+
 ---
 
 ## 📈 GitHub Stats
@@ -129,7 +130,6 @@ Multi-agent support system with intent routing, 5 specialist agents, hybrid RAG,
   <img src="https://ghchart.rshah.org/0E75B6/princeVerma73" alt="GitHub Contributions" width="100%"/>
 </p>
 
-
 ---
 
 ## 🎬 Beyond Code — Video Editor & Cinematographer
@@ -138,9 +138,10 @@ Multi-agent support system with intent routing, 5 specialist agents, hybrid RAG,
 
 **🎥 Lead — CINEMARA, Cinematography Club | IIIT Bhagalpur** *(Aug 2025 – Jul 2026)*
 
-- ✂️ Led **30+ creators**, mentoring peers in video editing, cinematography and storytelling
-- 📸 Ran **5+ workshops** on technical photography and creative content creation
+- ✂️ Led **30+ members**, mentoring peers in video editing, cinematography and creative storytelling
+- 📸 Ran **5+ workshops** on technical photography
 - 🎞️ Co-Lead for media production at **ENYUGMA'26** — official photography & videography
+
 ---
 
 ## 🔭 Currently Working On
@@ -153,31 +154,6 @@ Multi-agent support system with intent routing, 5 specialist agents, hybrid RAG,
 
 ---
 
-## 💡 Learning Roadmap
-
-```mermaid
-flowchart TD
-    A([AI / ML]) --> B[Machine Learning]
-    A --> C[Deep Learning]
-    C --> D[Transformers]
-    B --> E{{Generative AI}}
-    D --> E
-    E --> F[RAG]
-    E --> G[LLM Apps]
-    F --> H([Agentic AI])
-    G --> H
-    H --> I[LangGraph / Multi-Agent Systems]
-    I --> J[AI Engineering]
-    J --> K[MLOps]
-
-    style A fill:#0E75B6,color:#fff
-    style E fill:#8A2BE2,color:#fff
-    style H fill:#FFA116,color:#000
-    style K fill:#2EA043,color:#fff
-```
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -186,7 +162,7 @@ flowchart TD
   <a href="https://github.com/princeVerma73"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://leetcode.com/u/prince765/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
   <a href="https://codolio.com/profile/prince_verma73"><img src="https://img.shields.io/badge/Codolio-8A2BE2?style=for-the-badge"/></a>
-  <a href="mailto:princeverma87496@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:kprince8227@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <p align="center">
