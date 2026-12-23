@@ -31,7 +31,7 @@
 - 🧠 Deep learning models served through FastAPI
 - 💼 Former AI Intern @ DStarix Techno (Jul – Sep 2026)
 - 🌐 Open to remote opportunities & internships
-- 📫 Reach me: [kprince8227@gmail.com](mailto:kprince8227@gmail.com)
+- 📫 Reach me: [krprince8227@gmail.com](mailto:krprince8227@gmail.com)
 
 ---
 
